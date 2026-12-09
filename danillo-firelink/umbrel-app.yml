@@ -4,7 +4,7 @@ name: Firelink
 tagline: Instala e acompanha suas aplicações self-hosted (Supabase, n8n…)
 icon: https://raw.githubusercontent.com/danillo-ao/umbrel-store/main/danillo-firelink/icon.png
 category: developer
-version: "0.2.13"
+version: "0.2.14"
 port: 8789
 description: >-
   Gerenciador de stacks Docker Compose no seu Umbrel: instala o Supabase, o n8n, o Uptime Kuma, um
@@ -27,7 +27,7 @@ repo: https://github.com/danillo-ao/firelink
 support: https://github.com/danillo-ao/firelink/issues
 gallery: []
 releaseNotes: >-
-  Comandos de terminal: um docker run vira um docker-compose.yml escrito pelo próprio script (ao colar, ou pelo botão Converter em compose), para o firelink gerenciar a stack. A edição dos comandos na página da stack usa o mesmo editor da criação, com o $ verde e a ordem de execução.
+  Painel redesenhado no design system Forge: rail lateral com a placa do servidor, painéis com costuras e cores só como sinal. Novo: limpar os restos de stacks removidas (pastas e volumes). Stacks por comandos usam o compose que o script escreve.
 dependencies: []
 path: ""
 defaultUsername: ""
