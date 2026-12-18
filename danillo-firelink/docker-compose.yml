@@ -56,7 +56,7 @@ services:
       - ${APP_DATA_DIR}/run:/run/firelink
 
   web:
-    image: ghcr.io/danillo-ao/firelink-server:0.2.17@sha256:a32dfe7b29ddc07214b0c708b962a343502a2af71c16b4510bc9b78ff1a7b27f
+    image: ghcr.io/danillo-ao/firelink-server:0.2.18@sha256:944c67fef9783b380211dc23c9ee9433c85c929b65c33ac253e21732de0f4d21
     user: "1000:1000"
     init: true
     restart: on-failure
